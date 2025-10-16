@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="#87FB8C00"
+    android:orientation="vertical"
+
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <TextView
+        android:layout_alignParentTop="true"
+        android:id="@+id/tex1"
+        android:textColor="@color/white"
+        android:layout_margin="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:text="Welcome To My Cafe"
+        android:background="#84F4511E"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="30dp"
+        android:layout_height="wrap_content">
+
+    </TextView>
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="30dp"
+        android:foreground="@drawable/shape2"
+        app:cardMaxElevation="@dimen/cardview_compat_inset_shadow"
+        android:layout_below="@id/tex1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/img"
+
+            android:layout_height="match_parent">
+            <TextView
+                android:layout_margin="20dp"
+                android:background="@drawable/shape3"
+                android:layout_marginTop="20dp"
+                android:textSize="30dp"
+                android:textStyle="bold"
+               android:gravity="center"
+                android:layout_width="match_parent"
+                android:text="Order Now"
+                android:layout_height="wrap_content">
+
+            </TextView>
+            <EditText
+
+                android:id="@+id/et1"
+                android:layout_width="match_parent"
+                android:hint="Order one"
+                android:textSize="20dp"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                android:layout_margin="15dp"
+                android:background="@drawable/shape"
+                android:layout_height="50dp">
+
+            </EditText>
+            <EditText
+                android:id="@+id/et2"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:hint="Order two"
+                android:textSize="20dp"
+                android:layout_gravity="center"
+                android:layout_margin="15dp"
+                android:background="@drawable/shape"
+                android:layout_height="50dp">
+
+            </EditText>
+
+            <EditText
+                android:id="@+id/et3"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:hint="Order three"
+                android:textSize="20dp"
+                android:layout_gravity="center"
+                android:layout_margin="15dp"
+                android:background="@drawable/shape"
+                android:layout_height="50dp">
+
+            </EditText>
+
+            <EditText
+                android:id="@+id/et4"
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:hint="Order four"
+                android:textSize="20dp"
+                android:layout_gravity="center"
+                android:layout_margin="15dp"
+                android:background="@drawable/shape"
+                android:layout_height="50dp">
+
+            </EditText>
+            <Button
+                android:id="@+id/btn"
+                android:backgroundTint="@color/black"
+                android:layout_margin="10dp"
+                android:layout_width="wrap_content"
+                android:text="Order Now"
+                android:layout_gravity="center_horizontal"
+                android:textSize="20dp"
+                android:layout_height="wrap_content">
+
+            </Button>
+
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+</RelativeLayout>
